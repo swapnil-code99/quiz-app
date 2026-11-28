@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web Dev Quiz App | Swapnil</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="quiz-container">
+    <div class="quiz-header">
+      <h1>Web Development Quiz</h1>
+      <p id="progress-text">Question 1 of 5</p>
+    </div>
+
+    <div id="quiz-box">
+      <h2 id="question">Question goes here</h2>
+      <div id="options-list" class="options"></div>
+      <button id="next-btn" class="btn" disabled>Next Question</button>
+    </div>
+
+    <div id="result-box" class="hidden">
+      <h2>Quiz Completed!</h2>
+      <p id="score-text"></p>
+      <button id="restart-btn" class="btn">Play Again</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

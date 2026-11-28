@@ -1,0 +1,130 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #141414;
+  color: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.quiz-container {
+  background-color: #242424;
+  width: 100%;
+  max-width: 500px;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  border-top: 4px solid #ff7200;
+}
+
+.quiz-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #383838;
+}
+
+.quiz-header h1 {
+  font-size: 1.3rem;
+  color: #ff7200;
+}
+
+#progress-text {
+  font-size: 0.9rem;
+  color: #bbbbbb;
+}
+
+#question {
+  font-size: 1.15rem;
+  margin-bottom: 18px;
+  line-height: 1.5;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.option-btn {
+  background-color: #303030;
+  color: #ffffff;
+  border: 1px solid #444;
+  padding: 12px 15px;
+  border-radius: 8px;
+  text-align: left;
+  font-size: 0.98rem;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.option-btn:hover:not(:disabled) {
+  background-color: #3d3d3d;
+  border-color: #ff7200;
+}
+
+.option-btn.correct {
+  background-color: #1e6f3d;
+  border-color: #2ecc71;
+}
+
+.option-btn.wrong {
+  background-color: #7a2323;
+  border-color: #e74c3c;
+}
+
+.option-btn:disabled {
+  cursor: not-allowed;
+}
+
+.btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #ff7200;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn:hover:not(:disabled) {
+  background-color: #e06300;
+}
+
+.btn:disabled {
+  background-color: #555;
+  cursor: not-allowed;
+}
+
+.hidden {
+  display: none;
+}
+
+#result-box {
+  text-align: center;
+  padding: 20px 0;
+}
+
+#result-box h2 {
+  color: #ff7200;
+  margin-bottom: 10px;
+}
+
+#score-text {
+  font-size: 1.15rem;
+  margin-bottom: 20px;
+}
